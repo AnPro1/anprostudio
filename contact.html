@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AnPro Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="./index.html" class="brand">
+                <span class="icon">AP</span>
+                <span class="logo">AnPro Studio</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./works.html">Works</a></li>
+                    <li><a href="./contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact">
+            <div class="container">
+                <h1 class="section-title">Contact</h1>
+                <div class="contact-grid">
+                    <article class="contact-content">
+                        <h3>Contact Info</h3>
+                        <div class="contact-info">
+                            <button type="button" class="btn-secondary-action" onclick="showMail()">Show contact</button>
+                            <span id="mail" class="mail" aria-live="polite"></span>
+                        </div>
+                        <div class="contact-image-wrapper">
+                            <img src="./images/.webp" alt="Workspace desk setup" width="1600" height="1067" class="contact-image">
+                        </div>
+                    </article>
+
+                    <article class="contact-content">
+                        <h3>Contact Form</h3>
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="sr-only">Your name</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="sr-only">Your email</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                >
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="sr-only">Your phone number</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                >
+                            </div>
+                            <div class="form-group">
+                                <label for="text" class="sr-only">Your message</label>
+                                <textarea
+                                    id="text"
+                                    name="text"
+                                    placeholder="Enter your message"></textarea>    
+                            </div>
+                            <button type="submit" class="btn-primary contact-submit">Submit</button>
+                        </form>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Copyright © <span id="year"></span> Developed by AnPro Studio</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

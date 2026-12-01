@@ -4,15 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Custom Website Design | AnPro Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <div class="container">
-            <a href="./index.html" class="logo">AnPro Studio</a>
+            <a href="./index.html" class="brand">
+                <span class="icon">AP</span>
+                <span class="logo">AnPro Studio</span>
+            </a>
             <nav>
                 <ul>
-                    <li><a href="./index.html" class="active">Home</a></li>
+                    <li><a href="./index.html" aria-current="page">Home</a></li>
                     <li><a href="./works.html">Works</a></li>
                     <li><a href="./contact.html">Contact</a></li>
                 </ul>
@@ -24,40 +30,38 @@
         <section class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <div class="hero-title">I build custom, minimalist, and fully responsive websites</div>
-                    <p>Clean, modern front-end development for smooth user experiences</p>
-                    <a href="contact.html" class="hero-button">Start your project</a>
+                    <h1 class="hero-title">I build custom, minimalist, and fully responsive websites</h1>
+                    <p class="hero-subtitle">Clean, modern front-end development for smooth user experiences</p>
+                    <a href="./contact.html" class="btn-primary">Start your project</a>
                 </div>
-                <img src="./images/offer-anpro.png" alt="Offer" width="1536" height="1024" class="hero-image">
+                <div class="hero-offer">
+                    <img src="./images/offer-anpro.webp" alt="Special Offer: Once a month, I offer a nearly free website" width="1536" height="1024" class="hero-image">
+                    <span class="hero-offer-badge">Current status: <strong>Booking open for February onwards</strong></span>
+                </div>
+                <a href="./offer.html">Offer</a>
             </div>
         </section>
 
         <section class="features">
             <div class="container">
-                <h2>What I offer</h2>
+                <h2 class="feature-title">What I offer</h2>
                 <div class="features-grid">
                     <article class="feature-content">
-                        <img src="./images/adaptive-design.webp" alt="Adaptive design" width="1024" height="1024" class="feature-image">
-                        <h3>Adaptive design</h3>
-                        <p>Smooth layouts that look perfect on any device. Your website will automatically adjust to screens of all sizes — from smartphones to large monitors</p>
+                        <img src="./images/adaptive-design.webp" alt="Adaptive Design" width="1024" height="1024" class="feature-image">
+                        <h3>Adaptive Design</h3>
+                        <p>Smooth layouts that adapt to different screen sizes. Your website will adapt seamlessly to mobile, tablet, and desktop screens</p>
                     </article>
             
                     <article class="feature-content">
-                        <img src="./images/minimalist-style.webp" alt="Minimalist style" width="1024" height="1024" class="feature-image">
-                        <h3>Minimalist style</h3>
-                        <p>Clean, simple interfaces without unnecessary clutter. Focused, modern layouts that highlight your content and improve user experience.</p>
+                        <img src="./images/minimalist-style.webp" alt="Minimalist Style" width="1024" height="1024" class="feature-image">
+                        <h3>Minimalist Style</h3>
+                        <p>Clean, simple interfaces without unnecessary clutter. Focused, modern layouts that highlight your content and improve user experience</p>
                     </article>
 
                     <article class="feature-content">
-                        <img src="./images/lightweight-performance.webp" alt="Lightweight performance" width="1024" height="1024" class="feature-image">
-                        <h3>Lightweight performance</h3>
-                        <p>Fast loading and optimized front-end code. Optimized images, clean CSS, and efficient scripts ensure your site loads instantly</p>
-                    </article>
-
-                    <article class="feature-content">
-                        <img src="./images/flexbox-layouts.webp" alt="Flexbox layouts" width="1024" height="1024" class="feature-image">
-                        <h3>Flexbox layouts</h3>
-                        <p>Modern, flexible structure for precise positioning. Consistent, stable layouts that adapt smoothly to any content</p>
+                        <img src="./images/fast-performance.webp" alt="Fast Performance" width="1024" height="1024" class="feature-image">
+                        <h3>Fast Performance</h3>
+                        <p>Performance-focused front-end code with optimized images and modern CSS that helps websites load quickly</p>
                     </article>
                 </div>
             </div>
@@ -67,7 +71,7 @@
             <div class="container">
                 <blockquote>
                     <p>Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.</p>
-                    <cite>-Antoine de Saint-Exupéry</cite>
+                    <cite>- Antoine de Saint-Exupéry</cite>
                 </blockquote>
             </div>
         </section>
@@ -75,11 +79,11 @@
         <section class="cta-section">
             <div class="container">
                 <div class="cta-box">
-                    <div>
+                    <div class="cta-text">
                         <h2>Want a custom website?</h2>
-                        <p>Contact me and I'll bring your idea to life</p>
+                        <p>Contact me and let's turn your idea into a modern, responsive website</p>
                     </div>
-                    <a href="contact.html" class="cta-button">Start your project</a>
+                    <a href="./contact.html" class="btn-primary">Start your project</a>
                 </div>
             </div>
         </section>
@@ -87,8 +91,9 @@
 
     <footer>
         <div class="container">
-            <p>Copyright © AnPro Studio 2026</p>
+            <p>Copyright © <span id="year"></span> Developed by AnPro Studio</p>
         </div>
     </footer>
+    <script src="./script.js"></script>
 </body>
 </html>
