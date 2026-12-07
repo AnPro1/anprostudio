@@ -27,7 +27,7 @@
 
   /* Layout & Motion */
   --radius-sm: 0.5rem;
-  --radius-md: 0.875;
+  --radius-md: 0.875rem;
   --radius-lg: 1.25rem;
   --shadow-sm: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
   --transition-base: all 0.25s ease;
@@ -93,7 +93,8 @@ ul {
   padding-inline: 1.5rem;
 }
 
-.feature-title {
+.feature-title,
+.section-title {
   text-align: center;
   font-size: clamp(1.75rem, 3.5vw, 2.25rem);
   font-weight: 800;
@@ -724,7 +725,7 @@ footer p {
   width: fit-content;
   max-width: calc(100% - 3rem);
   margin-inline: auto;
-  margin-top: 5rem;
+  margin-top: 10rem;
   text-align: center;
 }
 
@@ -734,7 +735,7 @@ footer p {
   font-size: clamp(1.25rem, 1.8vw, 1.85rem);
   font-weight: 700;
   line-height: 1.25;
-  color: var(--color-accent);
+  color: rgb(234, 152, 0);
   border-bottom: 1px solid var(--color-border);
 }
 
